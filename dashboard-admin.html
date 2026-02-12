@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - DocCare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Dashboard Header -->
+    <header class="header dashboard-header">
+        <div class="container d-flex justify-between align-center">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> Doc<span>Care</span> <span
+                    class="badge badge-warning ml-1">Admin</span>
+            </a>
+
+            <div class="user-menu d-flex align-center">
+                <div class="user-profile d-flex align-center" style="gap: 10px; cursor: pointer;">
+                    <img src="https://via.placeholder.com/40" alt="Admin" class="avatar-sm">
+                    <span class="username">Super Admin</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-container container mt-3">
+        <div class="layout-grid dashboard-layout">
+
+            <!-- Dashboard Sidebar -->
+            <aside class="dash-sidebar">
+                <nav class="dash-nav">
+                    <a href="#" class="dash-link active"><i class="fas fa-tachometer-alt"></i> Overview</a>
+                    <a href="#" class="dash-link"><i class="fas fa-user-md"></i> Doctors</a>
+                    <a href="#" class="dash-link"><i class="fas fa-users"></i> Patients</a>
+                    <a href="#" class="dash-link"><i class="fas fa-calendar-alt"></i> Appointments</a>
+                    <a href="#" class="dash-link"><i class="fas fa-chart-line"></i> Reports</a>
+                    <a href="#" class="dash-link"><i class="fas fa-cogs"></i> Settings</a>
+                    <a href="index.html" class="dash-link text-danger"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </nav>
+            </aside>
+
+            <!-- Dashboard Content -->
+            <main class="dash-content">
+                <h2 class="mb-2">Admin Overview</h2>
+
+                <div class="grid dash-stats mb-3" style="grid-template-columns: repeat(4, 1fr);">
+                    <div class="stat-card">
+                        <div class="icon bg-blue-light text-primary"><i class="fas fa-user-md"></i></div>
+                        <div class="info">
+                            <h3>120</h3>
+                            <p>Doctors</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="icon bg-green-light text-success"><i class="fas fa-users"></i></div>
+                        <div class="info">
+                            <h3>4,500</h3>
+                            <p>Patients</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="icon bg-purple-light text-purple"><i class="fas fa-calendar-check"></i></div>
+                        <div class="info">
+                            <h3>320</h3>
+                            <p>Appointments</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="icon bg-orange-light text-warning"><i class="fas fa-comments"></i></div>
+                        <div class="info">
+                            <h3>150</h3>
+                            <p>Reviews</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="layout-grid" style="grid-template-columns: 2fr 1fr; gap: 1.5rem;">
+                    <div class="content-card">
+                        <div class="d-flex justify-between align-center mb-2">
+                            <h3>Recent Appointments</h3>
+                            <a href="#" class="text-primary text-sm">View All</a>
+                        </div>
+                        <table class="table width-100">
+                            <thead>
+                                <tr>
+                                    <th>Doctor</th>
+                                    <th>Patient</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Dr. Smith</td>
+                                    <td>John Doe</td>
+                                    <td>12 Oct</td>
+                                    <td><span class="badge badge-success">Confirmed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Dr. Rose</td>
+                                    <td>Emily W.</td>
+                                    <td>13 Oct</td>
+                                    <td><span class="badge badge-warning">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Dr. Lee</td>
+                                    <td>Michael B.</td>
+                                    <td>12 Oct</td>
+                                    <td><span class="badge badge-danger">Cancelled</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="content-card">
+                        <div class="d-flex justify-between align-center mb-2">
+                            <h3>New Doctors</h3>
+                            <a href="#" class="text-primary text-sm">View All</a>
+                        </div>
+                        <ul class="list-unstyled">
+                            <li class="d-flex align-center justify-between mb-2">
+                                <div class="d-flex align-center" style="gap: 10px;">
+                                    <img src="https://via.placeholder.com/40" class="avatar-sm" alt="Doc">
+                                    <div>
+                                        <h5 class="mb-0">Dr. Strange</h5>
+                                        <small class="text-light">Neuro</small>
+                                    </div>
+                                </div>
+                                <button class="btn-icon text-success"><i class="fas fa-check"></i></button>
+                            </li>
+                            <li class="d-flex align-center justify-between mb-2">
+                                <div class="d-flex align-center" style="gap: 10px;">
+                                    <img src="https://via.placeholder.com/40" class="avatar-sm" alt="Doc">
+                                    <div>
+                                        <h5 class="mb-0">Dr. Who</h5>
+                                        <small class="text-light">General</small>
+                                    </div>
+                                </div>
+                                <button class="btn-icon text-success"><i class="fas fa-check"></i></button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - DocCare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container d-flex justify-between align-center">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+            </a>
+
+            <nav class="navbar">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="doctors.html" class="nav-link">Find a Doctor</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions d-flex align-center">
+                <a href="login.html" class="btn btn-outline">Login / Register</a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="nav-links mobile-nav">
+            <a href="index.html">Home</a>
+            <a href="doctors.html">Find a Doctor</a>
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="btn btn-outline">Login / Register</a>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <div class="page-title-section text-center">
+        <div class="container">
+            <h1>Book Appointment</h1>
+            <p>Schedule a visit with Dr. John Smith</p>
+        </div>
+    </div>
+
+    <!-- Booking Content -->
+    <section class="section-padding pt-0">
+        <div class="container">
+            <div class="layout-grid booking-grid" style="grid-template-columns: 2fr 1fr;">
+
+                <!-- Booking Form/Steps -->
+                <div class="booking-content">
+
+                    <!-- Step Progress -->
+                    <div class="booking-steps mb-3">
+                        <div class="step active">1. Date & Time</div>
+                        <div class="step">2. Personal Info</div>
+                        <div class="step">3. Payment</div>
+                    </div>
+
+                    <div class="content-card mb-2">
+                        <h3 class="mb-2">Select Date</h3>
+                        <!-- Simple Calendar Simulation -->
+                        <div class="calendar-days d-flex mb-2">
+                            <div class="day-slot active">
+                                <span class="d-day">Mon</span>
+                                <span class="d-date">12</span>
+                            </div>
+                            <div class="day-slot">
+                                <span class="d-day">Tue</span>
+                                <span class="d-date">13</span>
+                            </div>
+                            <div class="day-slot">
+                                <span class="d-day">Wed</span>
+                                <span class="d-date">14</span>
+                            </div>
+                            <div class="day-slot">
+                                <span class="d-day">Thu</span>
+                                <span class="d-date">15</span>
+                            </div>
+                            <div class="day-slot">
+                                <span class="d-day">Fri</span>
+                                <span class="d-date">16</span>
+                            </div>
+                            <div class="day-slot disabled">
+                                <span class="d-day">Sat</span>
+                                <span class="d-date">17</span>
+                            </div>
+                        </div>
+
+                        <h3 class="mb-2">Select Time Slot</h3>
+                        <div class="time-slots">
+                            <div class="time-slot-group">
+                                <h5>Morning</h5>
+                                <div class="slots-grid">
+                                    <button class="slot-btn">09:00 AM</button>
+                                    <button class="slot-btn">09:30 AM</button>
+                                    <button class="slot-btn disabled">10:00 AM</button>
+                                    <button class="slot-btn">10:30 AM</button>
+                                    <button class="slot-btn active">11:00 AM</button>
+                                    <button class="slot-btn">11:30 AM</button>
+                                </div>
+                            </div>
+
+                            <div class="time-slot-group mt-2">
+                                <h5>Afternoon</h5>
+                                <div class="slots-grid">
+                                    <button class="slot-btn">02:00 PM</button>
+                                    <button class="slot-btn">02:30 PM</button>
+                                    <button class="slot-btn">03:00 PM</button>
+                                    <button class="slot-btn">03:30 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-between">
+                        <a href="doctor-profile.html" class="btn btn-outline">Back</a>
+                        <a href="booking-success.html" class="btn btn-primary">Proceed to Pay</a>
+                        <!-- Skipping steps for demo simplicity -->
+                    </div>
+                </div>
+
+                <!-- Booking Summary Sidebar -->
+                <aside class="sidebar">
+                    <div class="content-card">
+                        <h3>Booking Summary</h3>
+                        <div class="summary-doctor d-flex align-center mb-2 mt-1">
+                            <img src="https://img.freepik.com/free-photo/portrait-smiling-handsome-male-doctor-man_171337-5055.jpg"
+                                alt="Dr Smith"
+                                style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-right: 15px;">
+                            <div>
+                                <h4>Dr. John Smith</h4>
+                                <span class="text-light text-sm">Cardiologist</span>
+                            </div>
+                        </div>
+
+                        <div class="summary-details">
+                            <div class="d-flex justify-between mb-1">
+                                <span class="text-light">Date</span>
+                                <span>Mon, 12 Oct 2024</span>
+                            </div>
+                            <div class="d-flex justify-between mb-1">
+                                <span class="text-light">Time</span>
+                                <span>11:00 AM</span>
+                            </div>
+                            <div class="d-flex justify-between mb-1">
+                                <span class="text-light">Consultation Fee</span>
+                                <span>$50.00</span>
+                            </div>
+                            <div class="d-flex justify-between mb-1">
+                                <span class="text-light">Booking Fee</span>
+                                <span>$2.00</span>
+                            </div>
+                            <div class="border-top pt-1 mt-1 d-flex justify-between">
+                                <strong>Total</strong>
+                                <strong class="text-primary">$52.00</strong>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom text-center">
+                <p>&copy; 2024 DocCare. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Simple Interaction Script for Booking
+        const daySlots = document.querySelectorAll('.day-slot:not(.disabled)');
+        const timeSlots = document.querySelectorAll('.slot-btn:not(.disabled)');
+
+        daySlots.forEach(slot => {
+            slot.addEventListener('click', () => {
+                daySlots.forEach(s => s.classList.remove('active'));
+                slot.classList.add('active');
+            });
+        });
+
+        timeSlots.forEach(slot => {
+            slot.addEventListener('click', () => {
+                timeSlots.forEach(s => s.classList.remove('active'));
+                slot.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

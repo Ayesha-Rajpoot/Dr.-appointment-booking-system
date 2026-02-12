@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Details - DocCare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container d-flex justify-between align-center">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+            </a>
+
+            <nav class="navbar">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="doctors.html" class="nav-link">Find a Doctor</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions d-flex align-center">
+                <a href="login.html" class="btn btn-outline">Login / Register</a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="nav-links mobile-nav">
+            <a href="index.html">Home</a>
+            <a href="doctors.html">Find a Doctor</a>
+            <a href="about.html">About Us</a>
+            <a href="blog.html" class="active">Blog</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="btn btn-outline">Login / Register</a>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <div class="page-title-section text-center">
+        <div class="container">
+            <h1>Blog Details</h1>
+            <p>Read trending medical news and health tips.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="layout-grid" style="grid-template-columns: 2fr 1fr; gap: 3rem;">
+
+                <!-- Blog Detail Content -->
+                <div class="blog-detail">
+                    <div class="blog-card single-post">
+                        <div class="blog-img mb-2">
+                            <img id="post-image"
+                                src="https://img.freepik.com/free-photo/doctor-offering-medical-teleconsultation_23-2149329007.jpg"
+                                alt="Blog Single">
+                            <span class="category-badge">Health</span>
+                        </div>
+                        <div class="blog-content p-0">
+                            <div class="meta d-flex align-center text-light text-sm mb-1">
+                                <span><i class="far fa-user"></i> <span id="post-author">Dr. Smith</span></span>
+                                <span class="ml-1"><i class="far fa-calendar"></i> <span id="post-date">Oct 12,
+                                        2024</span></span>
+                                <span class="ml-1"><i class="far fa-comments"></i> 5 Comments</span>
+                            </div>
+                            <h2 class="mb-2" id="post-title">Top 10 Tips for a Healthy Heart</h2>
+
+                            <div class="post-body text-justify">
+                                <p class="mb-2">Maintaining a healthy heart is essential for overall well-being.
+                                    Cardiovascular diseases are the leading cause of death globally, but many of them
+                                    can be prevented with simple lifestyle changes. Here are the top 10 tips to keep
+                                    your heart strong and healthy.</p>
+
+                                <h4 class="mb-1">1. Eat a Heart-Healthy Diet</h4>
+                                <p class="mb-2">Focus on fruits, vegetables, whole grains, and lean proteins. Limit your
+                                    intake of saturated fats, trans fats, sodium, and added sugars. Foods rich in
+                                    omega-3 fatty acids, like salmon and walnuts, are excellent for heart health.</p>
+
+                                <h4 class="mb-1">2. Get Active</h4>
+                                <p class="mb-2">Aim for at least 30 minutes of moderate-intensity exercise, such as
+                                    walking, cycling, or swimming, most days of the week. Physical activity helps lower
+                                    blood pressure and cholesterol levels.</p>
+
+                                <blockquote>
+                                    "The best investment you can make is in your own health."
+                                </blockquote>
+
+                                <h4 class="mb-1">3. Manage Stress</h4>
+                                <p class="mb-2">Chronic stress can contribute to high blood pressure and other heart
+                                    disease risk factors. Practice stress-reducing techniques like meditation, deep
+                                    breathing exercises, or yoga.</p>
+
+                                <p>By following these tips, you can significantly reduce your risk of heart disease and
+                                    lead a longer, healthier life. Remember, small changes can make a big difference.
+                                </p>
+                            </div>
+
+                            <div class="post-tags mt-2 pt-2 border-top">
+                                <span class="text-bold mr-1">Tags:</span>
+                                <a href="#" class="badge badge-light mr-1">Heart</a>
+                                <a href="#" class="badge badge-light mr-1">Health</a>
+                                <a href="#" class="badge badge-light">Lifestyle</a>
+                            </div>
+
+                            <!-- Comments Section -->
+                            <div class="comments-section mt-3">
+                                <h3 class="mb-2">Comments (3)</h3>
+                                <div class="comment-list">
+                                    <div class="comment-item d-flex mb-2">
+                                        <img src="https://via.placeholder.com/50" alt="User" class="avatar-sm mr-1">
+                                        <div>
+                                            <h5>Jane Doe <span class="text-light text-sm">- 2 hours ago</span></h5>
+                                            <p>Great article! Very informative tips.</p>
+                                            <a href="#" class="text-primary text-sm">Reply</a>
+                                        </div>
+                                    </div>
+                                    <div class="comment-item d-flex mb-2 ml-2">
+                                        <img src="https://via.placeholder.com/50" alt="User" class="avatar-sm mr-1">
+                                        <div>
+                                            <h5>Dr. Smith <span class="text-light text-sm">- 1 hour ago</span></h5>
+                                            <p>Thank you Jane! Glad you found it helpful.</p>
+                                            <a href="#" class="text-primary text-sm">Reply</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Comment Form -->
+                                <div class="comment-form mt-3">
+                                    <h4 class="mb-1">Leave a Reply</h4>
+                                    <form>
+                                        <div class="layout-grid" style="grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                            <input type="text" placeholder="Your Name" class="form-control mb-1">
+                                            <input type="email" placeholder="Your Email" class="form-control mb-1">
+                                        </div>
+                                        <textarea rows="4" placeholder="Your Comment"
+                                            class="form-control mb-1"></textarea>
+                                        <button type="submit" class="btn btn-primary">Post Comment</button>
+                                    </form>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar blog-sidebar">
+                    <div class="widget search-widget mb-2">
+                        <div class="input-group">
+                            <input type="text" placeholder="Search...">
+                            <button class="btn btn-primary"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="widget category-widget mb-2 content-card">
+                        <h3 class="widget-title">Categories</h3>
+                        <ul class="list-unstyled mt-1">
+                            <li><a href="#">Health & Wellness <span>(12)</span></a></li>
+                            <li><a href="#">Cardiology <span>(5)</span></a></li>
+                            <li><a href="#">Neurology <span>(3)</span></a></li>
+                            <li><a href="#">Pediatrics <span>(8)</span></a></li>
+                            <li><a href="#">Medical News <span>(10)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="widget recent-posts-widget content-card">
+                        <h3 class="widget-title">Recent Posts</h3>
+                        <div class="recent-post-item d-flex align-center mt-1 mb-1">
+                            <img src="https://via.placeholder.com/60" alt="Thumb">
+                            <div>
+                                <h4><a href="#">Best Foods for Heart</a></h4>
+                                <span class="text-sm text-light">Oct 12, 2024</span>
+                            </div>
+                        </div>
+                        <div class="recent-post-item d-flex align-center mb-1">
+                            <img src="https://via.placeholder.com/60" alt="Thumb">
+                            <div>
+                                <h4><a href="#">Telemedicine Benefits</a></h4>
+                                <span class="text-sm text-light">Oct 10, 2024</span>
+                            </div>
+                        </div>
+                        <div class="recent-post-item d-flex align-center">
+                            <img src="https://via.placeholder.com/60" alt="Thumb">
+                            <div>
+                                <h4><a href="#">Understanding Flu</a></h4>
+                                <span class="text-sm text-light">Sep 28, 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid footer-grid">
+                <div class="footer-widget">
+                    <a href="index.html" class="logo footer-logo">
+                        <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+                    </a>
+                    <p>Providing the best medical services with top specialists. Your health is our priority.</p>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="doctors.html">Find a Doctor</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Specialties</h4>
+                    <ul>
+                        <li><a href="#">Cardiology</a></li>
+                        <li><a href="#">Neurology</a></li>
+                        <li><a href="#">Dermatology</a></li>
+                        <li><a href="#">Pediatrics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical St, Health City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@doccare.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2024 DocCare. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Simple script to simulate dynamic content based on basic URL params
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const title = urlParams.get('title');
+
+            if (title) {
+                document.getElementById('post-title').innerText = decodeURIComponent(title);
+                document.title = decodeURIComponent(title) + " - DocCare";
+                // In a real app we would fetch content based on ID
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - DocCare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-container fade-in">
+        <div class="auth-card">
+            <div class="auth-header text-center">
+                <a href="index.html" class="logo justify-center mb-2">
+                    <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+                </a>
+                <div class="auth-toggle">
+                    <button class="toggle-btn active" id="login-toggle">Login</button>
+                    <button class="toggle-btn" id="register-toggle">Register</button>
+                </div>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form active">
+                <h3 class="text-center mb-2">Welcome Back</h3>
+
+                <div class="form-group mb-2">
+                    <label>Email Address</label>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <div class="form-group mb-2">
+                    <label>Password</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Enter your password" required>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-between mb-2" style="font-size: 0.9rem;">
+                    <label class="d-flex align-center" style="gap: 5px;">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#" class="text-primary">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary width-100 mb-2">Login</button>
+
+                <div class="social-login text-center">
+                    <p class="mb-1 text-light">Or login with</p>
+                    <div class="d-flex justify-center" style="gap: 1rem;">
+                        <button type="button" class="btn social-btn"><i class="fab fa-google"></i></button>
+                        <button type="button" class="btn social-btn"><i class="fab fa-facebook-f"></i></button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" class="auth-form">
+                <h3 class="text-center mb-2">Create Account</h3>
+
+                <div class="form-group mb-2">
+                    <label>I am a:</label>
+                    <div class="role-select d-flex justify-between" style="gap: 1rem;">
+                        <label class="role-option active">
+                            <input type="radio" name="role" value="patient" checked>
+                            <i class="fas fa-user-injured"></i> Patient
+                        </label>
+                        <label class="role-option">
+                            <input type="radio" name="role" value="doctor">
+                            <i class="fas fa-user-md"></i> Doctor
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group mb-2">
+                    <label>Full Name</label>
+                    <div class="input-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Enter your full name" required>
+                    </div>
+                </div>
+
+                <div class="form-group mb-2">
+                    <label>Email Address</label>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <div class="form-group mb-2">
+                    <label>Password</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Create a password" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary width-100 mb-2">Register</button>
+
+                <div class="text-center">
+                    <p>Already have an account? <a href="#" id="switch-to-login" class="text-primary">Login here</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Simple Toggle Logic
+        const loginToggle = document.getElementById('login-toggle');
+        const registerToggle = document.getElementById('register-toggle');
+        const loginForm = document.getElementById('login-form');
+        const registerForm = document.getElementById('register-form');
+        const switchToLogin = document.getElementById('switch-to-login');
+
+        function showLogin() {
+            loginForm.classList.add('active');
+            registerForm.classList.remove('active');
+            loginToggle.classList.add('active');
+            registerToggle.classList.remove('active');
+        }
+
+        function showRegister() {
+            registerForm.classList.add('active');
+            loginForm.classList.remove('active');
+            registerToggle.classList.add('active');
+            loginToggle.classList.remove('active');
+        }
+
+        loginToggle.addEventListener('click', showLogin);
+        registerToggle.addEventListener('click', showRegister);
+        switchToLogin.addEventListener('click', (e) => {
+            e.preventDefault();
+            showLogin();
+        });
+
+        // Check URL parameters for auto-selection
+        window.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const action = urlParams.get('action');
+            const role = urlParams.get('role');
+
+            if (action === 'register') {
+                showRegister();
+            }
+
+            if (role === 'doctor') {
+                const doctorRadio = document.querySelector('input[name="role"][value="doctor"]');
+                if (doctorRadio) {
+                    doctorRadio.checked = true;
+                    // Trigger change event if needed, or update UI styles for the selection
+                    doctorRadio.parentElement.click();
+                }
+            }
+        });
+
+        // Add active class to selected role
+        const roleOptions = document.querySelectorAll('.role-option');
+        roleOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                roleOptions.forEach(opt => opt.classList.remove('active'));
+                option.classList.add('active');
+                const radio = option.querySelector('input[type="radio"]');
+                if (radio) radio.checked = true;
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocCare - Find & Book Best Doctors</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container d-flex justify-between align-center">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+            </a>
+
+            <nav class="navbar">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="doctors.html" class="nav-link">Find a Doctor</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions d-flex align-center">
+                <a href="login.html" class="btn btn-outline">Login / Register</a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="nav-links mobile-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="doctors.html">Find a Doctor</a>
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="btn btn-outline">Login / Register</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero d-flex align-center">
+        <div class="hero-bg-shape"></div>
+        <div class="container d-flex align-center justify-between hero-content-wrapper">
+            <div class="hero-content fade-in">
+                <h1>Find The Best <span class="highlight">Doctor</span> Near You</h1>
+                <p>Book appointments with top-rated doctors and specialists in your area. Modern healthcare at your
+                    fingertips.</p>
+
+                <div class="search-box">
+                    <form action="doctors.html" class="search-form d-flex">
+                        <div class="input-group">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search by doctor, specialty...">
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" placeholder="Location">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Search</button>
+                    </form>
+                </div>
+
+                <div class="hero-stats d-flex mt-2">
+                    <div class="stat-item">
+                        <h3>1k+</h3>
+                        <p>Doctors</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>20k+</h3>
+                        <p>Patients</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Specialties</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <img src="https://img.freepik.com/free-photo/portrait-successful-mid-adult-doctor-with-crossed-arms_1262-12865.jpg?t=st=1715000000~exp=1715003600~hmac=abcdef123456"
+                    alt="Doctor" onerror="this.src='https://via.placeholder.com/600x700?text=Doctor+Image'">
+                <!-- Floating Card -->
+                <div class="floating-card">
+                    <div class="icon"><i class="fas fa-user-md"></i></div>
+                    <div class="text">
+                        <h4>Dr. Sarah</h4>
+                        <p>Cardiologist</p>
+                    </div>
+                    <div class="check"><i class="fas fa-check-circle"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Why Choose DocCare?</h2>
+                <p>We provide the best healthcare services with top-notch facilities.</p>
+            </div>
+
+            <div class="grid features-grid">
+                <div class="feature-card text-center">
+                    <div class="icon-box">
+                        <i class="fas fa-user-doctor"></i>
+                    </div>
+                    <h3>Expert Doctors</h3>
+                    <p>Highly qualified and experienced doctors available for you.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div class="icon-box">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Easy Booking</h3>
+                    <p>Book appointments instantly with our user-friendly system.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div class="icon-box">
+                        <i class="fas fa-truck-medical"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Get medical assistance and support anytime, anywhere.</p>
+                </div>
+                <div class="feature-card text-center">
+                    <div class="icon-box">
+                        <i class="fas fa-briefcase-medical"></i>
+                    </div>
+                    <h3>Modern Facilities</h3>
+                    <p>Access to state-of-the-art medical equipment and clear reports.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Doctors Section -->
+    <section class="top-doctors section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Top Rated Doctors</h2>
+                <p>Book appointments with the most trusted specialists.</p>
+            </div>
+
+            <div class="grid doctors-grid">
+                <!-- Doctor Card 1 -->
+                <div class="doctor-card">
+                    <div class="doc-img">
+                        <img src="https://img.freepik.com/free-photo/portrait-smiling-handsome-male-doctor-man_171337-5055.jpg"
+                            alt="Doctor" onerror="this.src='https://via.placeholder.com/300x350?text=Dr+Smith'">
+                    </div>
+                    <div class="doc-info">
+                        <span class="specialty">Cardiologist</span>
+                        <h3>Dr. John Smith</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i> 4.9 (120 Reviews)
+                        </div>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i> New York, USA
+                        </div>
+                        <a href="doctor-profile.html" class="btn btn-outline mt-1 width-100">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 2 -->
+                <div class="doctor-card">
+                    <div class="doc-img">
+                        <img src="https://img.freepik.com/free-photo/pleased-young-female-doctor-wearing-medical-robe-stethoscope-around-neck-standing-with-closed-posture_409827-254.jpg"
+                            alt="Doctor" onerror="this.src='https://via.placeholder.com/300x350?text=Dr+Emily'">
+                    </div>
+                    <div class="doc-info">
+                        <span class="specialty">Neurologist</span>
+                        <h3>Dr. Emily Rose</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i> 4.8 (95 Reviews)
+                        </div>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i> London, UK
+                        </div>
+                        <a href="doctor-profile.html" class="btn btn-outline mt-1 width-100">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 3 -->
+                <div class="doctor-card">
+                    <div class="doc-img">
+                        <img src="https://img.freepik.com/free-photo/doctor-working-hospital-background_1303-30545.jpg"
+                            alt="Doctor" onerror="this.src='https://via.placeholder.com/300x350?text=Dr+David'">
+                    </div>
+                    <div class="doc-info">
+                        <span class="specialty">Dermatologist</span>
+                        <h3>Dr. David Lee</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i> 4.7 (80 Reviews)
+                        </div>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i> Sydney, AU
+                        </div>
+                        <a href="doctor-profile.html" class="btn btn-outline mt-1 width-100">Book Appointment</a>
+                    </div>
+                </div>
+                <!-- Doctor Card 4 -->
+                <div class="doctor-card">
+                    <div class="doc-img">
+                        <img src="https://img.freepik.com/free-photo/female-doctor-lab-coat-white-isolated-confident-smile_343596-6556.jpg"
+                            alt="Doctor" onerror="this.src='https://via.placeholder.com/300x350?text=Dr+Sarah'">
+                    </div>
+                    <div class="doc-info">
+                        <span class="specialty">Pediatrician</span>
+                        <h3>Dr. Sarah White</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i> 5.0 (150 Reviews)
+                        </div>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i> Toronto, CA
+                        </div>
+                        <a href="doctor-profile.html" class="btn btn-outline mt-1 width-100">Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-3">
+                <a href="doctors.html" class="btn btn-primary">View All Doctors</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section class="latest-news section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Latest Health News</h2>
+                <p>Stay updated with the latest medical tips and news.</p>
+            </div>
+
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- Blog Post 1 -->
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://img.freepik.com/free-photo/doctor-offering-medical-teleconsultation_23-2149329007.jpg"
+                            alt="Blog 1">
+                        <span class="category-badge">Health</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="meta d-flex align-center text-light text-sm mb-1">
+                            <span><i class="far fa-calendar"></i> Oct 12, 2024</span>
+                        </div>
+                        <h3><a href="blog-single.html?title=Top 10 Tips for a Healthy Heart">Top 10 Tips for a Healthy
+                                Heart</a></h3>
+                        <p>Discover simple lifestyle changes that can significantly improve your heart health.</p>
+                        <a href="blog-single.html?title=Top 10 Tips for a Healthy Heart" class="read-more">Read More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 2 -->
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://img.freepik.com/free-photo/female-doctor-using-tablet-hospital_23-2148827765.jpg"
+                            alt="Blog 2">
+                        <span class="category-badge">Technology</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="meta d-flex align-center text-light text-sm mb-1">
+                            <span><i class="far fa-calendar"></i> Oct 10, 2024</span>
+                        </div>
+                        <h3><a href="blog-single.html?title=The Future of Telemedicine">The Future of Telemedicine</a>
+                        </h3>
+                        <p>How digital healthcare is finding new ways to connect patients with doctors remotely.</p>
+                        <a href="blog-single.html?title=The Future of Telemedicine" class="read-more">Read More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog Post 3 -->
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://img.freepik.com/free-photo/diet-concept-fruit-vegetables_23-2148536345.jpg"
+                            alt="Blog 3">
+                        <span class="category-badge">Nutrition</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="meta d-flex align-center text-light text-sm mb-1">
+                            <span><i class="far fa-calendar"></i> Oct 08, 2024</span>
+                        </div>
+                        <h3><a href="blog-single.html?title=Balanced Diet for Immunity">Balanced Diet for Immunity</a>
+                        </h3>
+                        <p>Essential foods to include in your daily diet to boost your immune system naturally.</p>
+                        <a href="blog-single.html?title=Balanced Diet for Immunity" class="read-more">Read More <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-3">
+                <a href="blog.html" class="btn btn-outline">View All Posts</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container text-center">
+            <h2>Are You a Doctor?</h2>
+            <p class="mb-2">Are you a qualified doctor? Join our network and expand your reach.</p>
+            <a href="login.html?action=register&role=doctor" class="btn btn-white mt-1">Join as a Doctor</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid footer-grid">
+                <div class="footer-widget">
+                    <a href="index.html" class="logo footer-logo">
+                        <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+                    </a>
+                    <p>Providing the best medical services with top specialists. Your health is our priority.</p>
+                    <div class="social-links mt-1">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="doctors.html">Find a Doctor</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Specialties</h4>
+                    <ul>
+                        <li><a href="#">Cardiology</a></li>
+                        <li><a href="#">Neurology</a></li>
+                        <li><a href="#">Dermatology</a></li>
+                        <li><a href="#">Pediatrics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical St, Health City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@doccare.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2024 DocCare. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

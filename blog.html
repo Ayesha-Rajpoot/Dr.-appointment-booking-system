@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Blog - DocCare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container d-flex justify-between align-center">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+            </a>
+
+            <nav class="navbar">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="doctors.html" class="nav-link">Find a Doctor</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions d-flex align-center">
+                <a href="login.html" class="btn btn-outline">Login / Register</a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="nav-links mobile-nav">
+            <a href="index.html">Home</a>
+            <a href="doctors.html">Find a Doctor</a>
+            <a href="about.html">About Us</a>
+            <a href="blog.html" class="active">Blog</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="btn btn-outline">Login / Register</a>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <div class="page-title-section text-center">
+        <div class="container">
+            <h1>Medical Blog</h1>
+            <p>Latest health tips, news, and medical advice.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="layout-grid" style="grid-template-columns: 2fr 1fr; gap: 3rem;">
+
+                <!-- Blog Posts Grid -->
+                <div class="blog-list">
+                    <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem;">
+
+                        <!-- Blog Post 1 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://img.freepik.com/free-photo/doctor-offering-medical-teleconsultation_23-2149329007.jpg"
+                                    alt="Blog 1">
+                                <span class="category-badge">Health</span>
+                            </div>
+                            <div class="blog-content">
+                                <div class="meta d-flex align-center text-light text-sm mb-1">
+                                    <span><i class="far fa-user"></i> Dr. Smith</span>
+                                    <span class="ml-1"><i class="far fa-calendar"></i> Oct 12, 2024</span>
+                                </div>
+                                <h3><a href="blog-single.html?title=Top 10 Tips for a Healthy Heart">Top 10 Tips for a
+                                        Healthy Heart</a></h3>
+                                <p>Discover simple lifestyle changes that can significantly improve your heart health
+                                    and prevent cardiovascular diseases.</p>
+                                <a href="blog-single.html?title=Top 10 Tips for a Healthy Heart" class="read-more">Read
+                                    More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Blog Post 2 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://img.freepik.com/free-photo/female-doctor-using-tablet-hospital_23-2148827765.jpg"
+                                    alt="Blog 2">
+                                <span class="category-badge">Technology</span>
+                            </div>
+                            <div class="blog-content">
+                                <div class="meta d-flex align-center text-light text-sm mb-1">
+                                    <span><i class="far fa-user"></i> Dr. Emily</span>
+                                    <span class="ml-1"><i class="far fa-calendar"></i> Oct 10, 2024</span>
+                                </div>
+                                <h3><a href="blog-single.html?title=The Future of Telemedicine">The Future of
+                                        Telemedicine</a></h3>
+                                <p>How digital healthcare is finding new ways to connect patients with doctors remotely.
+                                </p>
+                                <a href="blog-single.html?title=The Future of Telemedicine" class="read-more">Read More
+                                    <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Blog Post 3 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://img.freepik.com/free-photo/diet-concept-fruit-vegetables_23-2148536345.jpg"
+                                    alt="Blog 3">
+                                <span class="category-badge">nutrition</span>
+                            </div>
+                            <div class="blog-content">
+                                <div class="meta d-flex align-center text-light text-sm mb-1">
+                                    <span><i class="far fa-user"></i> Dr. David</span>
+                                    <span class="ml-1"><i class="far fa-calendar"></i> Oct 08, 2024</span>
+                                </div>
+                                <h3><a href="blog-single.html?title=Balanced Diet for Immunity">Balanced Diet for
+                                        Immunity</a></h3>
+                                <p>Essential foods to include in your daily diet to boost your immune system naturally.
+                                </p>
+                                <a href="blog-single.html?title=Balanced Diet for Immunity" class="read-more">Read More
+                                    <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Blog Post 4 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://img.freepik.com/free-photo/medical-stethoscope-isolated-white-background_1232-2313.jpg"
+                                    alt="Blog 4">
+                                <span class="category-badge">Wellness</span>
+                            </div>
+                            <div class="blog-content">
+                                <div class="meta d-flex align-center text-light text-sm mb-1">
+                                    <span><i class="far fa-user"></i> Admin</span>
+                                    <span class="ml-1"><i class="far fa-calendar"></i> Oct 05, 2024</span>
+                                </div>
+                                <h3><a href="blog-single.html?title=Mental Health Awareness">Mental Health Awareness</a>
+                                </h3>
+                                <p>Understanding the importance of mental well-being in today's fast-paced world.</p>
+                                <a href="blog-single.html?title=Mental Health Awareness" class="read-more">Read More <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination mt-3 text-center">
+                        <a href="#" class="page-link active">1</a>
+                        <a href="#" class="page-link">2</a>
+                        <a href="#" class="page-link"><i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar blog-sidebar">
+                    <div class="widget search-widget mb-2">
+                        <div class="input-group">
+                            <input type="text" placeholder="Search...">
+                            <button class="btn btn-primary"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="widget category-widget mb-2 content-card">
+                        <h3 class="widget-title">Categories</h3>
+                        <ul class="list-unstyled mt-1">
+                            <li><a href="#">Health & Wellness <span>(12)</span></a></li>
+                            <li><a href="#">Cardiology <span>(5)</span></a></li>
+                            <li><a href="#">Neurology <span>(3)</span></a></li>
+                            <li><a href="#">Pediatrics <span>(8)</span></a></li>
+                            <li><a href="#">Medical News <span>(10)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="widget recent-posts-widget content-card">
+                        <h3 class="widget-title">Recent Posts</h3>
+                        <div class="recent-post-item d-flex align-center mt-1 mb-1">
+                            <img src="https://via.placeholder.com/60" alt="Thumb">
+                            <div>
+                                <h4><a href="blog-single.html?title=Best Foods for Heart">Best Foods for Heart</a></h4>
+                                <span class="text-sm text-light">Oct 12, 2024</span>
+                            </div>
+                        </div>
+                        <div class="recent-post-item d-flex align-center mb-1">
+                            <img src="https://via.placeholder.com/60" alt="Thumb">
+                            <div>
+                                <h4><a href="blog-single.html?title=Telemedicine Benefits">Telemedicine Benefits</a>
+                                </h4>
+                                <span class="text-sm text-light">Oct 10, 2024</span>
+                            </div>
+                        </div>
+                        <div class="recent-post-item d-flex align-center">
+                            <img src="https://via.placeholder.com/60" alt="Thumb">
+                            <div>
+                                <h4><a href="blog-single.html?title=Understanding Flu">Understanding Flu</a></h4>
+                                <span class="text-sm text-light">Sep 28, 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid footer-grid">
+                <div class="footer-widget">
+                    <a href="index.html" class="logo footer-logo">
+                        <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+                    </a>
+                    <p>Providing the best medical services with top specialists. Your health is our priority.</p>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="doctors.html">Find a Doctor</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Specialties</h4>
+                    <ul>
+                        <li><a href="#">Cardiology</a></li>
+                        <li><a href="#">Neurology</a></li>
+                        <li><a href="#">Dermatology</a></li>
+                        <li><a href="#">Pediatrics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical St, Health City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@doccare.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2024 DocCare. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

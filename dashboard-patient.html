@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard - DocCare</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Dashboard Header -->
+    <header class="header dashboard-header">
+        <div class="container d-flex justify-between align-center">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heartbeat"></i> Doc<span>Care</span>
+            </a>
+
+            <div class="user-menu d-flex align-center">
+                <div class="notification-bell mr-2">
+                    <i class="far fa-bell"></i>
+                    <span class="badge-dot"></span>
+                </div>
+                <div class="user-profile d-flex align-center" style="gap: 10px; cursor: pointer;">
+                    <img src="https://via.placeholder.com/40" alt="User" class="avatar-sm">
+                    <span class="username">John Doe</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-container container mt-3">
+        <div class="layout-grid dashboard-layout">
+
+            <!-- Dashboard Sidebar -->
+            <aside class="dash-sidebar">
+                <div class="user-box text-center mb-2">
+                    <img src="https://via.placeholder.com/100" alt="User" class="avatar-lg mb-1">
+                    <h4>John Doe</h4>
+                    <p class="text-light">Patient ID: #2024001</p>
+                </div>
+                <nav class="dash-nav">
+                    <a href="#" class="dash-link active"><i class="fas fa-columns"></i> Dashboard</a>
+                    <a href="#" class="dash-link"><i class="fas fa-calendar-check"></i> My Appointments</a>
+                    <a href="#" class="dash-link"><i class="fas fa-file-medical-alt"></i> Medical Records</a>
+                    <a href="#" class="dash-link"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="index.html" class="dash-link text-danger"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </nav>
+            </aside>
+
+            <!-- Dashboard Content -->
+            <main class="dash-content">
+                <h2 class="mb-2">Dashboard Overview</h2>
+
+                <div class="grid dash-stats mb-3" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="stat-card">
+                        <div class="icon bg-blue-light text-primary"><i class="fas fa-calendar-alt"></i></div>
+                        <div class="info">
+                            <h3>02</h3>
+                            <p>Upcoming Appointments</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="icon bg-green-light text-success"><i class="fas fa-check-circle"></i></div>
+                        <div class="info">
+                            <h3>12</h3>
+                            <p>Completed Visits</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="icon bg-purple-light text-purple"><i class="fas fa-heartbeat"></i></div>
+                        <div class="info">
+                            <h3>Normal</h3>
+                            <p>Health Status</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h3>Upcoming Appointments</h3>
+                    <div class="appointment-list mt-2">
+                        <!-- Item 1 -->
+                        <div class="appointment-item d-flex justify-between align-center mb-2 pb-2 border-bottom">
+                            <div class="d-flex align-center" style="gap: 1rem;">
+                                <img src="https://img.freepik.com/free-photo/portrait-smiling-handsome-male-doctor-man_171337-5055.jpg"
+                                    alt="Doctor" class="avatar-md">
+                                <div>
+                                    <h4>Dr. John Smith</h4>
+                                    <span class="text-light">Cardiologist</span>
+                                    <div class="date-time text-sm mt-05">
+                                        <i class="far fa-calendar"></i> 12 Oct, 2024
+                                        <i class="far fa-clock ml-1"></i> 11:00 AM
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="actions">
+                                <span class="badge badge-success mb-1 d-inline-block">Confirmed</span>
+                                <br>
+                                <button class="btn btn-outline btn-sm text-danger border-danger">Cancel</button>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="appointment-item d-flex justify-between align-center">
+                            <div class="d-flex align-center" style="gap: 1rem;">
+                                <img src="https://img.freepik.com/free-photo/pleased-young-female-doctor-wearing-medical-robe-stethoscope-around-neck-standing-with-closed-posture_409827-254.jpg"
+                                    alt="Doctor" class="avatar-md">
+                                <div>
+                                    <h4>Dr. Emily Rose</h4>
+                                    <span class="text-light">Neurologist</span>
+                                    <div class="date-time text-sm mt-05">
+                                        <i class="far fa-calendar"></i> 15 Oct, 2024
+                                        <i class="far fa-clock ml-1"></i> 02:30 PM
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="actions">
+                                <span class="badge badge-warning mb-1 d-inline-block">Pending</span>
+                                <br>
+                                <button class="btn btn-outline btn-sm text-danger border-danger">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
